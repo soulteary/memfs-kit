@@ -15,6 +15,11 @@ templates and `http.FileServer(http.FS(root))`. The filesystem owns its data,
 supports concurrent operations, and returns independent, seekable file
 snapshots. There are no dependencies outside the Go standard library.
 
+## v1.1.4
+
+This patch updates the CI report tools. Go 1.27.5 is required, as in v1.1.3.
+See the [v1.1.4 release notes](.github/releases/v1.1.4.md).
+
 ## v1.1.2
 
 This patch raises the required Go version to 1.27.4. The API and behavior are
@@ -45,7 +50,7 @@ improvements are recorded in the [v1.1.0 release notes](.github/releases/v1.1.0.
 Go **1.27.4 or newer**.
 
 ```sh
-go get github.com/soulteary/memfs-kit@v1.1.2
+go get github.com/soulteary/memfs-kit@v1.1.4
 ```
 
 The module is `github.com/soulteary/memfs-kit`; the Go package name is `memfs`.
